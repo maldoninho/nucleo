@@ -1,0 +1,13 @@
+[project]
+name = "biblioteca"
+version = "0.1.0"
+description = "CENTRAL KNOWLEDGE BRAIN — local-first, persistent, evidence-based knowledge system"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+
+[project.scripts]
+biblioteca = "biblioteca.interfaces.cli:main"
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"

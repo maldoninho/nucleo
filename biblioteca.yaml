@@ -1,0 +1,28 @@
+biblioteca:
+  home: ./biblioteca
+  db_path: ./storage/sqlite/biblioteca.db
+  log_level: INFO
+  allow_external_research: false
+
+storage:
+  sqlite: ./storage/sqlite
+  vector: ./storage/vector
+  evidence: ./storage/evidence
+  logs: ./storage/logs
+  backups: ./storage/backups
+  exports: ./storage/exports
+
+api:
+  enabled: true
+  port: 8090
+
+mcp:
+  enabled: false
+  port: 8091
+
+inbox_watcher:
+  enabled: false
+
+research:
+  allow_external: false
+  max_sources_per_query: 5
