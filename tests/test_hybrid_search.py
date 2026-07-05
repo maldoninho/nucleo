@@ -1,5 +1,5 @@
-from biblioteca.memory.ingestion import ingest_memory
-from biblioteca.memory.hybrid_search import search_hybrid
+from nucleo.memory.ingestion import ingest_memory
+from nucleo.memory.hybrid_search import search_hybrid
 
 
 def _populate():

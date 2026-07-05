@@ -1,5 +1,5 @@
-from biblioteca.core.database import get_db, health
-from biblioteca.memory.memory_router import count_memories
+from nucleo.core.database import get_db, health
+from nucleo.memory.memory_router import count_memories
 
 
 def test_status():

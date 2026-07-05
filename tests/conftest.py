@@ -4,12 +4,12 @@ import tempfile
 import pytest
 
 _db_path = os.path.join(tempfile.mkdtemp(), "test.db")
-os.environ["BIBLIOTECA_DB_PATH"] = _db_path
+os.environ["NUCLEO_DB_PATH"] = _db_path
 
 
 @pytest.fixture(autouse=True)
 def _clean_db():
-    from biblioteca.core.database import get_db
+    from nucleo.core.database import get_db
     db = get_db()
     db.executescript("""
         PRAGMA foreign_keys=OFF;

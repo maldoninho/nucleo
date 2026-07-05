@@ -1,5 +1,5 @@
-from biblioteca.core.database import get_db, health
-from biblioteca.core.config import Config
+from nucleo.core.database import get_db, health
+from nucleo.core.config import Config
 
 
 def test_db_creates():

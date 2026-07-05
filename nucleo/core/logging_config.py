@@ -4,7 +4,7 @@ from pathlib import Path
 from .config import Config
 
 
-def setup_logging(name: str = "biblioteca") -> logging.Logger:
+def setup_logging(name: str = "nucleo") -> logging.Logger:
     logger = logging.getLogger(name)
     if logger.handlers:
         return logger
@@ -19,7 +19,7 @@ def setup_logging(name: str = "biblioteca") -> logging.Logger:
 
     log_dir = Config.storage_logs
     log_dir.mkdir(parents=True, exist_ok=True)
-    fh = logging.FileHandler(str(log_dir / "biblioteca.log"))
+    fh = logging.FileHandler(str(log_dir / "nucleo.log"))
     fh.setFormatter(fmt)
     logger.addHandler(fh)
 

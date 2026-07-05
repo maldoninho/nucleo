@@ -9,7 +9,7 @@ from ..agent.knowledge_agent import ask
 
 
 def main():
-    parser = argparse.ArgumentParser(prog="biblioteca", description="CENTRAL KNOWLEDGE BRAIN")
+    parser = argparse.ArgumentParser(prog="nucleo", description="CENTRAL KNOWLEDGE BRAIN")
     sub = parser.add_subparsers(dest="command")
 
     sub.add_parser("init", help="Initialize storage and database")
@@ -79,7 +79,7 @@ def main():
     if args.command == "init":
         Config.ensure_dirs()
         get_db()
-        print("BIBLIOTECA initialized.")
+        print("NUCLEO initialized.")
         return
 
     if args.command == "status":

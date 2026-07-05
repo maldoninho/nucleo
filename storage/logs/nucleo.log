@@ -1,0 +1,667 @@
+2026-07-04 00:41:19,987 [INFO] nucleo.memory.writeback: Memory 1 created: Title
+2026-07-04 00:41:19,998 [INFO] nucleo.memory.writeback: Memory 2 created: Python Best Practices
+2026-07-04 00:41:20,009 [INFO] nucleo.memory.writeback: Memory 3 created: Evidence Test
+2026-07-04 00:41:20,019 [INFO] nucleo.memory.writeback: Memory 4 created: Sourced Memory
+2026-07-04 00:41:20,029 [INFO] nucleo.memory.writeback: Memory 5 created: Citation Test
+2026-07-04 00:41:20,042 [INFO] nucleo.memory.writeback: Memory 6 created: Python Setup
+2026-07-04 00:41:20,049 [INFO] nucleo.memory.writeback: Memory 7 created: Rust Setup
+2026-07-04 00:41:20,063 [INFO] nucleo.memory.writeback: Memory 8 created: Python Language
+2026-07-04 00:41:20,077 [INFO] nucleo.memory.writeback: Memory 9 created: Project Alpha Config
+2026-07-04 00:41:20,085 [INFO] nucleo.memory.writeback: Memory 10 created: Project Beta Config
+2026-07-04 00:41:20,096 [INFO] nucleo.memory.writeback: Memory 11 created: Rule 0
+2026-07-04 00:41:20,104 [INFO] nucleo.memory.writeback: Memory 12 created: Rule 1
+2026-07-04 00:41:20,111 [INFO] nucleo.memory.writeback: Memory 13 created: Rule 2
+2026-07-04 00:41:20,117 [INFO] nucleo.memory.writeback: Memory 14 created: Rule 3
+2026-07-04 00:41:20,127 [INFO] nucleo.memory.writeback: Memory 15 created: Rule 4
+2026-07-04 00:41:20,150 [INFO] nucleo.memory.writeback: Memory 16 created: Test Rule
+2026-07-04 00:41:20,159 [INFO] nucleo.memory.writeback: Memory 17 created: Duplicate
+2026-07-04 00:42:05,329 [INFO] nucleo.memory.writeback: Memory 1 created: Title
+2026-07-04 00:42:05,338 [INFO] nucleo.memory.writeback: Memory 2 created: Python Best Practices
+2026-07-04 00:42:05,349 [INFO] nucleo.memory.writeback: Memory 3 created: Evidence Test
+2026-07-04 00:42:05,362 [INFO] nucleo.memory.writeback: Memory 4 created: Sourced Memory
+2026-07-04 00:42:05,374 [INFO] nucleo.memory.writeback: Memory 5 created: Citation Test
+2026-07-04 00:42:05,387 [INFO] nucleo.memory.writeback: Memory 6 created: Python Setup
+2026-07-04 00:42:05,396 [INFO] nucleo.memory.writeback: Memory 7 created: Rust Setup
+2026-07-04 00:42:05,426 [INFO] nucleo.memory.writeback: Memory 8 created: Python Language
+2026-07-04 00:42:05,447 [INFO] nucleo.memory.writeback: Memory 9 created: Project Alpha Config
+2026-07-04 00:42:05,457 [INFO] nucleo.memory.writeback: Memory 10 created: Project Beta Config
+2026-07-04 00:42:05,468 [INFO] nucleo.memory.writeback: Memory 11 created: Rule 0
+2026-07-04 00:42:05,476 [INFO] nucleo.memory.writeback: Memory 12 created: Rule 1
+2026-07-04 00:42:05,483 [INFO] nucleo.memory.writeback: Memory 13 created: Rule 2
+2026-07-04 00:42:05,490 [INFO] nucleo.memory.writeback: Memory 14 created: Rule 3
+2026-07-04 00:42:05,497 [INFO] nucleo.memory.writeback: Memory 15 created: Rule 4
+2026-07-04 00:42:05,516 [INFO] nucleo.memory.writeback: Memory 16 created: Test Rule
+2026-07-04 00:42:05,527 [INFO] nucleo.memory.writeback: Memory 17 created: Duplicate
+2026-07-04 00:43:29,327 [INFO] nucleo.memory.writeback: Memory 1 created: Title
+2026-07-04 00:44:02,744 [INFO] nucleo.memory.writeback: Memory 1 created: Title
+2026-07-04 00:45:31,188 [INFO] nucleo.memory.writeback: Memory 1 created: Title
+2026-07-04 00:45:31,219 [INFO] nucleo.memory.writeback: Memory 2 created: Python Best Practices
+2026-07-04 00:45:31,254 [INFO] nucleo.memory.writeback: Memory 3 created: Evidence Test
+2026-07-04 00:45:31,282 [INFO] nucleo.memory.writeback: Memory 4 created: Sourced Memory
+2026-07-04 00:45:31,309 [INFO] nucleo.memory.writeback: Memory 5 created: Citation Test
+2026-07-04 00:45:31,342 [INFO] nucleo.memory.writeback: Memory 6 created: Python Setup
+2026-07-04 00:45:31,352 [INFO] nucleo.memory.writeback: Memory 7 created: Rust Setup
+2026-07-04 00:45:31,384 [INFO] nucleo.memory.writeback: Memory 8 created: Python Setup
+2026-07-04 00:45:31,390 [INFO] nucleo.memory.writeback: Memory 9 created: Rust Setup
+2026-07-04 00:45:31,449 [INFO] nucleo.memory.writeback: Memory 10 created: Python Language
+2026-07-04 00:45:31,477 [INFO] nucleo.memory.writeback: Memory 11 created: Python Language
+2026-07-04 00:45:31,523 [INFO] nucleo.memory.writeback: Memory 12 created: Project Alpha Config
+2026-07-04 00:45:31,530 [INFO] nucleo.memory.writeback: Memory 13 created: Project Beta Config
+2026-07-04 00:45:31,557 [INFO] nucleo.memory.writeback: Memory 14 created: Rule 0
+2026-07-04 00:45:31,564 [INFO] nucleo.memory.writeback: Memory 15 created: Rule 1
+2026-07-04 00:45:31,571 [INFO] nucleo.memory.writeback: Memory 16 created: Rule 2
+2026-07-04 00:45:31,577 [INFO] nucleo.memory.writeback: Memory 17 created: Rule 3
+2026-07-04 00:45:31,584 [INFO] nucleo.memory.writeback: Memory 18 created: Rule 4
+2026-07-04 00:45:31,614 [INFO] nucleo.memory.writeback: Memory 19 created: Rule 0
+2026-07-04 00:45:31,621 [INFO] nucleo.memory.writeback: Memory 20 created: Rule 1
+2026-07-04 00:45:31,628 [INFO] nucleo.memory.writeback: Memory 21 created: Rule 2
+2026-07-04 00:45:31,635 [INFO] nucleo.memory.writeback: Memory 22 created: Rule 3
+2026-07-04 00:45:31,642 [INFO] nucleo.memory.writeback: Memory 23 created: Rule 4
+2026-07-04 00:45:31,667 [INFO] nucleo.memory.writeback: Memory 24 created: Rule 0
+2026-07-04 00:45:31,676 [INFO] nucleo.memory.writeback: Memory 25 created: Rule 1
+2026-07-04 00:45:31,686 [INFO] nucleo.memory.writeback: Memory 26 created: Rule 2
+2026-07-04 00:45:31,694 [INFO] nucleo.memory.writeback: Memory 27 created: Rule 3
+2026-07-04 00:45:31,702 [INFO] nucleo.memory.writeback: Memory 28 created: Rule 4
+2026-07-04 00:45:31,812 [INFO] nucleo.memory.writeback: Memory 29 created: Test Rule
+2026-07-04 00:45:31,857 [INFO] nucleo.memory.writeback: Memory 30 created: Duplicate
+2026-07-04 00:45:54,255 [INFO] nucleo.memory.writeback: Memory 1 created: Title
+2026-07-04 00:45:54,283 [INFO] nucleo.memory.writeback: Memory 2 created: Python Best Practices
+2026-07-04 00:45:54,311 [INFO] nucleo.memory.writeback: Memory 3 created: Evidence Test
+2026-07-04 00:45:54,337 [INFO] nucleo.memory.writeback: Memory 4 created: Sourced Memory
+2026-07-04 00:45:54,362 [INFO] nucleo.memory.writeback: Memory 5 created: Citation Test
+2026-07-04 00:45:54,395 [INFO] nucleo.memory.writeback: Memory 6 created: Python Setup
+2026-07-04 00:45:54,404 [INFO] nucleo.memory.writeback: Memory 7 created: Rust Setup
+2026-07-04 00:45:54,437 [INFO] nucleo.memory.writeback: Memory 8 created: Python Setup
+2026-07-04 00:45:54,446 [INFO] nucleo.memory.writeback: Memory 9 created: Rust Setup
+2026-07-04 00:45:54,520 [INFO] nucleo.memory.writeback: Memory 10 created: Python Language
+2026-07-04 00:45:54,549 [INFO] nucleo.memory.writeback: Memory 11 created: Python Language
+2026-07-04 00:45:54,591 [INFO] nucleo.memory.writeback: Memory 12 created: Project Alpha Config
+2026-07-04 00:45:54,599 [INFO] nucleo.memory.writeback: Memory 13 created: Project Beta Config
+2026-07-04 00:45:54,625 [INFO] nucleo.memory.writeback: Memory 14 created: Rule 0
+2026-07-04 00:45:54,632 [INFO] nucleo.memory.writeback: Memory 15 created: Rule 1
+2026-07-04 00:45:54,639 [INFO] nucleo.memory.writeback: Memory 16 created: Rule 2
+2026-07-04 00:45:54,646 [INFO] nucleo.memory.writeback: Memory 17 created: Rule 3
+2026-07-04 00:45:54,653 [INFO] nucleo.memory.writeback: Memory 18 created: Rule 4
+2026-07-04 00:45:54,679 [INFO] nucleo.memory.writeback: Memory 19 created: Rule 0
+2026-07-04 00:45:54,686 [INFO] nucleo.memory.writeback: Memory 20 created: Rule 1
+2026-07-04 00:45:54,693 [INFO] nucleo.memory.writeback: Memory 21 created: Rule 2
+2026-07-04 00:45:54,700 [INFO] nucleo.memory.writeback: Memory 22 created: Rule 3
+2026-07-04 00:45:54,706 [INFO] nucleo.memory.writeback: Memory 23 created: Rule 4
+2026-07-04 00:45:54,729 [INFO] nucleo.memory.writeback: Memory 24 created: Rule 0
+2026-07-04 00:45:54,736 [INFO] nucleo.memory.writeback: Memory 25 created: Rule 1
+2026-07-04 00:45:54,743 [INFO] nucleo.memory.writeback: Memory 26 created: Rule 2
+2026-07-04 00:45:54,749 [INFO] nucleo.memory.writeback: Memory 27 created: Rule 3
+2026-07-04 00:45:54,757 [INFO] nucleo.memory.writeback: Memory 28 created: Rule 4
+2026-07-04 00:45:54,832 [INFO] nucleo.memory.writeback: Memory 29 created: Test Rule
+2026-07-04 00:45:54,877 [INFO] nucleo.memory.writeback: Memory 30 created: Duplicate
+2026-07-04 00:46:25,578 [INFO] nucleo.memory.writeback: Memory 1 created: Title
+2026-07-04 00:46:25,603 [INFO] nucleo.memory.writeback: Memory 2 created: Python Best Practices
+2026-07-04 00:46:25,630 [INFO] nucleo.memory.writeback: Memory 3 created: Evidence Test
+2026-07-04 00:46:25,657 [INFO] nucleo.memory.writeback: Memory 4 created: Sourced Memory
+2026-07-04 00:46:25,684 [INFO] nucleo.memory.writeback: Memory 5 created: Citation Test
+2026-07-04 00:46:25,712 [INFO] nucleo.memory.writeback: Memory 6 created: Python Setup
+2026-07-04 00:46:25,718 [INFO] nucleo.memory.writeback: Memory 7 created: Rust Setup
+2026-07-04 00:46:25,770 [INFO] nucleo.memory.writeback: Memory 8 created: Python Setup
+2026-07-04 00:46:25,778 [INFO] nucleo.memory.writeback: Memory 9 created: Rust Setup
+2026-07-04 00:46:25,840 [INFO] nucleo.memory.writeback: Memory 10 created: Python Language
+2026-07-04 00:46:25,866 [INFO] nucleo.memory.writeback: Memory 11 created: Python Language
+2026-07-04 00:46:25,895 [INFO] nucleo.memory.writeback: Memory 12 created: Project Alpha Config
+2026-07-04 00:46:25,903 [INFO] nucleo.memory.writeback: Memory 13 created: Project Beta Config
+2026-07-04 00:46:25,927 [INFO] nucleo.memory.writeback: Memory 14 created: Rule 0
+2026-07-04 00:46:25,939 [INFO] nucleo.memory.writeback: Memory 15 created: Rule 1
+2026-07-04 00:46:25,946 [INFO] nucleo.memory.writeback: Memory 16 created: Rule 2
+2026-07-04 00:46:25,953 [INFO] nucleo.memory.writeback: Memory 17 created: Rule 3
+2026-07-04 00:46:25,960 [INFO] nucleo.memory.writeback: Memory 18 created: Rule 4
+2026-07-04 00:46:25,990 [INFO] nucleo.memory.writeback: Memory 19 created: Rule 0
+2026-07-04 00:46:25,998 [INFO] nucleo.memory.writeback: Memory 20 created: Rule 1
+2026-07-04 00:46:26,004 [INFO] nucleo.memory.writeback: Memory 21 created: Rule 2
+2026-07-04 00:46:26,012 [INFO] nucleo.memory.writeback: Memory 22 created: Rule 3
+2026-07-04 00:46:26,018 [INFO] nucleo.memory.writeback: Memory 23 created: Rule 4
+2026-07-04 00:46:26,043 [INFO] nucleo.memory.writeback: Memory 24 created: Rule 0
+2026-07-04 00:46:26,050 [INFO] nucleo.memory.writeback: Memory 25 created: Rule 1
+2026-07-04 00:46:26,060 [INFO] nucleo.memory.writeback: Memory 26 created: Rule 2
+2026-07-04 00:46:26,067 [INFO] nucleo.memory.writeback: Memory 27 created: Rule 3
+2026-07-04 00:46:26,076 [INFO] nucleo.memory.writeback: Memory 28 created: Rule 4
+2026-07-04 00:46:26,154 [INFO] nucleo.memory.writeback: Memory 29 created: Test Rule
+2026-07-04 00:46:26,193 [INFO] nucleo.memory.writeback: Memory 30 created: Duplicate
+2026-07-04 00:48:07,878 [INFO] nucleo.memory.writeback: Memory 1 created: Title
+2026-07-04 00:48:07,904 [INFO] nucleo.memory.writeback: Memory 2 created: Python Best Practices
+2026-07-04 00:48:07,932 [INFO] nucleo.memory.writeback: Memory 3 created: Evidence Test
+2026-07-04 00:48:07,961 [INFO] nucleo.memory.writeback: Memory 4 created: Sourced Memory
+2026-07-04 00:48:07,985 [INFO] nucleo.memory.writeback: Memory 5 created: Citation Test
+2026-07-04 00:48:08,017 [INFO] nucleo.memory.writeback: Memory 6 created: Python Setup
+2026-07-04 00:48:08,024 [INFO] nucleo.memory.writeback: Memory 7 created: Rust Setup
+2026-07-04 00:48:08,051 [INFO] nucleo.memory.writeback: Memory 8 created: Python Setup
+2026-07-04 00:48:08,058 [INFO] nucleo.memory.writeback: Memory 9 created: Rust Setup
+2026-07-04 00:48:08,116 [INFO] nucleo.memory.writeback: Memory 10 created: Python Language
+2026-07-04 00:48:08,143 [INFO] nucleo.memory.writeback: Memory 11 created: Python Language
+2026-07-04 00:48:08,171 [INFO] nucleo.memory.writeback: Memory 12 created: Project Alpha Config
+2026-07-04 00:48:08,193 [INFO] nucleo.memory.writeback: Memory 13 created: Project Beta Config
+2026-07-04 00:48:08,221 [INFO] nucleo.memory.writeback: Memory 14 created: Rule 0
+2026-07-04 00:48:08,227 [INFO] nucleo.memory.writeback: Memory 15 created: Rule 1
+2026-07-04 00:48:08,233 [INFO] nucleo.memory.writeback: Memory 16 created: Rule 2
+2026-07-04 00:48:08,240 [INFO] nucleo.memory.writeback: Memory 17 created: Rule 3
+2026-07-04 00:48:08,246 [INFO] nucleo.memory.writeback: Memory 18 created: Rule 4
+2026-07-04 00:48:08,271 [INFO] nucleo.memory.writeback: Memory 19 created: Rule 0
+2026-07-04 00:48:08,283 [INFO] nucleo.memory.writeback: Memory 20 created: Rule 1
+2026-07-04 00:48:08,289 [INFO] nucleo.memory.writeback: Memory 21 created: Rule 2
+2026-07-04 00:48:08,296 [INFO] nucleo.memory.writeback: Memory 22 created: Rule 3
+2026-07-04 00:48:08,303 [INFO] nucleo.memory.writeback: Memory 23 created: Rule 4
+2026-07-04 00:48:08,326 [INFO] nucleo.memory.writeback: Memory 24 created: Rule 0
+2026-07-04 00:48:08,334 [INFO] nucleo.memory.writeback: Memory 25 created: Rule 1
+2026-07-04 00:48:08,342 [INFO] nucleo.memory.writeback: Memory 26 created: Rule 2
+2026-07-04 00:48:08,351 [INFO] nucleo.memory.writeback: Memory 27 created: Rule 3
+2026-07-04 00:48:08,358 [INFO] nucleo.memory.writeback: Memory 28 created: Rule 4
+2026-07-04 00:48:08,441 [INFO] nucleo.memory.writeback: Memory 29 created: Test Rule
+2026-07-04 00:48:08,486 [INFO] nucleo.memory.writeback: Memory 30 created: Duplicate
+2026-07-04 00:48:20,675 [INFO] nucleo.memory.writeback: Memory 1 created: Title
+2026-07-04 00:48:20,725 [INFO] nucleo.memory.writeback: Memory 2 created: Python Best Practices
+2026-07-04 00:48:20,753 [INFO] nucleo.memory.writeback: Memory 3 created: Evidence Test
+2026-07-04 00:48:20,779 [INFO] nucleo.memory.writeback: Memory 4 created: Sourced Memory
+2026-07-04 00:48:20,806 [INFO] nucleo.memory.writeback: Memory 5 created: Citation Test
+2026-07-04 00:48:20,838 [INFO] nucleo.memory.writeback: Memory 6 created: Python Setup
+2026-07-04 00:48:20,845 [INFO] nucleo.memory.writeback: Memory 7 created: Rust Setup
+2026-07-04 00:48:20,872 [INFO] nucleo.memory.writeback: Memory 8 created: Python Setup
+2026-07-04 00:48:20,879 [INFO] nucleo.memory.writeback: Memory 9 created: Rust Setup
+2026-07-04 00:48:20,939 [INFO] nucleo.memory.writeback: Memory 10 created: Python Language
+2026-07-04 00:48:20,969 [INFO] nucleo.memory.writeback: Memory 11 created: Python Language
+2026-07-04 00:48:21,002 [INFO] nucleo.memory.writeback: Memory 12 created: Project Alpha Config
+2026-07-04 00:48:21,009 [INFO] nucleo.memory.writeback: Memory 13 created: Project Beta Config
+2026-07-04 00:48:21,035 [INFO] nucleo.memory.writeback: Memory 14 created: Rule 0
+2026-07-04 00:48:21,042 [INFO] nucleo.memory.writeback: Memory 15 created: Rule 1
+2026-07-04 00:48:21,050 [INFO] nucleo.memory.writeback: Memory 16 created: Rule 2
+2026-07-04 00:48:21,057 [INFO] nucleo.memory.writeback: Memory 17 created: Rule 3
+2026-07-04 00:48:21,065 [INFO] nucleo.memory.writeback: Memory 18 created: Rule 4
+2026-07-04 00:48:21,096 [INFO] nucleo.memory.writeback: Memory 19 created: Rule 0
+2026-07-04 00:48:21,104 [INFO] nucleo.memory.writeback: Memory 20 created: Rule 1
+2026-07-04 00:48:21,111 [INFO] nucleo.memory.writeback: Memory 21 created: Rule 2
+2026-07-04 00:48:21,117 [INFO] nucleo.memory.writeback: Memory 22 created: Rule 3
+2026-07-04 00:48:21,125 [INFO] nucleo.memory.writeback: Memory 23 created: Rule 4
+2026-07-04 00:48:21,148 [INFO] nucleo.memory.writeback: Memory 24 created: Rule 0
+2026-07-04 00:48:21,156 [INFO] nucleo.memory.writeback: Memory 25 created: Rule 1
+2026-07-04 00:48:21,164 [INFO] nucleo.memory.writeback: Memory 26 created: Rule 2
+2026-07-04 00:48:21,173 [INFO] nucleo.memory.writeback: Memory 27 created: Rule 3
+2026-07-04 00:48:21,181 [INFO] nucleo.memory.writeback: Memory 28 created: Rule 4
+2026-07-04 00:48:21,256 [INFO] nucleo.memory.writeback: Memory 29 created: Test Rule
+2026-07-04 00:48:21,297 [INFO] nucleo.memory.writeback: Memory 30 created: Duplicate
+2026-07-04 00:49:15,241 [INFO] nucleo.memory.writeback: Memory 1 created: Title
+2026-07-04 00:49:15,272 [INFO] nucleo.memory.writeback: Memory 2 created: Python Best Practices
+2026-07-04 00:49:15,305 [INFO] nucleo.memory.writeback: Memory 3 created: Evidence Test
+2026-07-04 00:49:15,371 [INFO] nucleo.memory.writeback: Memory 4 created: Sourced Memory
+2026-07-04 00:49:15,401 [INFO] nucleo.memory.writeback: Memory 5 created: Citation Test
+2026-07-04 00:49:15,431 [INFO] nucleo.memory.writeback: Memory 6 created: Python Setup
+2026-07-04 00:49:15,437 [INFO] nucleo.memory.writeback: Memory 7 created: Rust Setup
+2026-07-04 00:49:15,471 [INFO] nucleo.memory.writeback: Memory 8 created: Python Setup
+2026-07-04 00:49:15,482 [INFO] nucleo.memory.writeback: Memory 9 created: Rust Setup
+2026-07-04 00:49:15,584 [INFO] nucleo.memory.writeback: Memory 10 created: Python Language
+2026-07-04 00:49:15,615 [INFO] nucleo.memory.writeback: Memory 11 created: Python Language
+2026-07-04 00:49:15,662 [INFO] nucleo.memory.writeback: Memory 12 created: Project Alpha Config
+2026-07-04 00:49:15,670 [INFO] nucleo.memory.writeback: Memory 13 created: Project Beta Config
+2026-07-04 00:49:15,703 [INFO] nucleo.memory.writeback: Memory 14 created: Rule 0
+2026-07-04 00:49:15,711 [INFO] nucleo.memory.writeback: Memory 15 created: Rule 1
+2026-07-04 00:49:15,718 [INFO] nucleo.memory.writeback: Memory 16 created: Rule 2
+2026-07-04 00:49:15,729 [INFO] nucleo.memory.writeback: Memory 17 created: Rule 3
+2026-07-04 00:49:15,736 [INFO] nucleo.memory.writeback: Memory 18 created: Rule 4
+2026-07-04 00:49:15,761 [INFO] nucleo.memory.writeback: Memory 19 created: Rule 0
+2026-07-04 00:49:15,768 [INFO] nucleo.memory.writeback: Memory 20 created: Rule 1
+2026-07-04 00:49:15,775 [INFO] nucleo.memory.writeback: Memory 21 created: Rule 2
+2026-07-04 00:49:15,782 [INFO] nucleo.memory.writeback: Memory 22 created: Rule 3
+2026-07-04 00:49:15,791 [INFO] nucleo.memory.writeback: Memory 23 created: Rule 4
+2026-07-04 00:49:15,816 [INFO] nucleo.memory.writeback: Memory 24 created: Rule 0
+2026-07-04 00:49:15,823 [INFO] nucleo.memory.writeback: Memory 25 created: Rule 1
+2026-07-04 00:49:15,832 [INFO] nucleo.memory.writeback: Memory 26 created: Rule 2
+2026-07-04 00:49:15,840 [INFO] nucleo.memory.writeback: Memory 27 created: Rule 3
+2026-07-04 00:49:15,846 [INFO] nucleo.memory.writeback: Memory 28 created: Rule 4
+2026-07-04 00:49:15,929 [INFO] nucleo.memory.writeback: Memory 29 created: Test Rule
+2026-07-04 00:49:15,978 [INFO] nucleo.memory.writeback: Memory 30 created: Duplicate
+2026-07-04 00:50:08,957 [INFO] nucleo.memory.writeback: Memory 1 created: Python Language
+2026-07-04 00:51:02,502 [INFO] nucleo.memory.writeback: Memory 2 created: API Test
+2026-07-04 00:51:24,335 [INFO] nucleo.memory.writeback: Memory 1 created: Title
+2026-07-04 00:51:24,365 [INFO] nucleo.memory.writeback: Memory 2 created: Python Best Practices
+2026-07-04 00:51:24,393 [INFO] nucleo.memory.writeback: Memory 3 created: Evidence Test
+2026-07-04 00:51:24,426 [INFO] nucleo.memory.writeback: Memory 4 created: Sourced Memory
+2026-07-04 00:51:24,471 [INFO] nucleo.memory.writeback: Memory 5 created: Citation Test
+2026-07-04 00:51:24,500 [INFO] nucleo.memory.writeback: Memory 6 created: Python Setup
+2026-07-04 00:51:24,507 [INFO] nucleo.memory.writeback: Memory 7 created: Rust Setup
+2026-07-04 00:51:24,534 [INFO] nucleo.memory.writeback: Memory 8 created: Python Setup
+2026-07-04 00:51:24,543 [INFO] nucleo.memory.writeback: Memory 9 created: Rust Setup
+2026-07-04 00:51:24,608 [INFO] nucleo.memory.writeback: Memory 10 created: Python Language
+2026-07-04 00:51:24,640 [INFO] nucleo.memory.writeback: Memory 11 created: Python Language
+2026-07-04 00:51:24,671 [INFO] nucleo.memory.writeback: Memory 12 created: Project Alpha Config
+2026-07-04 00:51:24,678 [INFO] nucleo.memory.writeback: Memory 13 created: Project Beta Config
+2026-07-04 00:51:24,712 [INFO] nucleo.memory.writeback: Memory 14 created: Rule 0
+2026-07-04 00:51:24,719 [INFO] nucleo.memory.writeback: Memory 15 created: Rule 1
+2026-07-04 00:51:24,727 [INFO] nucleo.memory.writeback: Memory 16 created: Rule 2
+2026-07-04 00:51:24,735 [INFO] nucleo.memory.writeback: Memory 17 created: Rule 3
+2026-07-04 00:51:24,746 [INFO] nucleo.memory.writeback: Memory 18 created: Rule 4
+2026-07-04 00:51:24,775 [INFO] nucleo.memory.writeback: Memory 19 created: Rule 0
+2026-07-04 00:51:24,783 [INFO] nucleo.memory.writeback: Memory 20 created: Rule 1
+2026-07-04 00:51:24,790 [INFO] nucleo.memory.writeback: Memory 21 created: Rule 2
+2026-07-04 00:51:24,798 [INFO] nucleo.memory.writeback: Memory 22 created: Rule 3
+2026-07-04 00:51:24,805 [INFO] nucleo.memory.writeback: Memory 23 created: Rule 4
+2026-07-04 00:51:24,835 [INFO] nucleo.memory.writeback: Memory 24 created: Rule 0
+2026-07-04 00:51:24,844 [INFO] nucleo.memory.writeback: Memory 25 created: Rule 1
+2026-07-04 00:51:24,854 [INFO] nucleo.memory.writeback: Memory 26 created: Rule 2
+2026-07-04 00:51:24,863 [INFO] nucleo.memory.writeback: Memory 27 created: Rule 3
+2026-07-04 00:51:24,870 [INFO] nucleo.memory.writeback: Memory 28 created: Rule 4
+2026-07-04 00:51:24,962 [INFO] nucleo.memory.writeback: Memory 29 created: Test Rule
+2026-07-04 00:51:25,007 [INFO] nucleo.memory.writeback: Memory 30 created: Duplicate
+2026-07-04 00:52:39,416 [INFO] nucleo.memory.writeback: Memory 1 created: Title
+2026-07-04 00:52:39,454 [INFO] nucleo.memory.writeback: Memory 2 created: Python Best Practices
+2026-07-04 00:52:39,483 [INFO] nucleo.memory.writeback: Memory 3 created: Evidence Test
+2026-07-04 00:52:39,514 [INFO] nucleo.memory.writeback: Memory 4 created: Sourced Memory
+2026-07-04 00:52:39,544 [INFO] nucleo.memory.writeback: Memory 5 created: Citation Test
+2026-07-04 00:52:39,573 [INFO] nucleo.memory.writeback: Memory 6 created: Python Setup
+2026-07-04 00:52:39,579 [INFO] nucleo.memory.writeback: Memory 7 created: Rust Setup
+2026-07-04 00:52:39,607 [INFO] nucleo.memory.writeback: Memory 8 created: Python Setup
+2026-07-04 00:52:39,614 [INFO] nucleo.memory.writeback: Memory 9 created: Rust Setup
+2026-07-04 00:52:39,680 [INFO] nucleo.memory.writeback: Memory 10 created: Python Language
+2026-07-04 00:52:39,710 [INFO] nucleo.memory.writeback: Memory 11 created: Python Language
+2026-07-04 00:52:39,736 [INFO] nucleo.memory.writeback: Memory 12 created: Project Alpha Config
+2026-07-04 00:52:39,744 [INFO] nucleo.memory.writeback: Memory 13 created: Project Beta Config
+2026-07-04 00:52:39,775 [INFO] nucleo.memory.writeback: Memory 14 created: Rule 0
+2026-07-04 00:52:39,782 [INFO] nucleo.memory.writeback: Memory 15 created: Rule 1
+2026-07-04 00:52:39,789 [INFO] nucleo.memory.writeback: Memory 16 created: Rule 2
+2026-07-04 00:52:39,798 [INFO] nucleo.memory.writeback: Memory 17 created: Rule 3
+2026-07-04 00:52:39,805 [INFO] nucleo.memory.writeback: Memory 18 created: Rule 4
+2026-07-04 00:52:39,832 [INFO] nucleo.memory.writeback: Memory 19 created: Rule 0
+2026-07-04 00:52:39,839 [INFO] nucleo.memory.writeback: Memory 20 created: Rule 1
+2026-07-04 00:52:39,847 [INFO] nucleo.memory.writeback: Memory 21 created: Rule 2
+2026-07-04 00:52:39,854 [INFO] nucleo.memory.writeback: Memory 22 created: Rule 3
+2026-07-04 00:52:39,866 [INFO] nucleo.memory.writeback: Memory 23 created: Rule 4
+2026-07-04 00:52:39,893 [INFO] nucleo.memory.writeback: Memory 24 created: Rule 0
+2026-07-04 00:52:39,899 [INFO] nucleo.memory.writeback: Memory 25 created: Rule 1
+2026-07-04 00:52:39,906 [INFO] nucleo.memory.writeback: Memory 26 created: Rule 2
+2026-07-04 00:52:39,914 [INFO] nucleo.memory.writeback: Memory 27 created: Rule 3
+2026-07-04 00:52:39,922 [INFO] nucleo.memory.writeback: Memory 28 created: Rule 4
+2026-07-04 00:52:40,011 [INFO] nucleo.memory.writeback: Memory 29 created: Test Rule
+2026-07-04 00:52:40,055 [INFO] nucleo.memory.writeback: Memory 30 created: Duplicate
+2026-07-04 00:54:14,339 [INFO] nucleo.memory.writeback: Memory 1 created: Title
+2026-07-04 00:54:14,422 [INFO] nucleo.memory.writeback: Memory 2 created: Python Best Practices
+2026-07-04 00:54:14,450 [INFO] nucleo.memory.writeback: Memory 3 created: Evidence Test
+2026-07-04 00:54:14,482 [INFO] nucleo.memory.writeback: Memory 4 created: Sourced Memory
+2026-07-04 00:54:14,516 [INFO] nucleo.memory.writeback: Memory 5 created: Citation Test
+2026-07-04 00:54:14,548 [INFO] nucleo.memory.writeback: Memory 6 created: Python Setup
+2026-07-04 00:54:14,555 [INFO] nucleo.memory.writeback: Memory 7 created: Rust Setup
+2026-07-04 00:54:14,584 [INFO] nucleo.memory.writeback: Memory 8 created: Python Setup
+2026-07-04 00:54:14,592 [INFO] nucleo.memory.writeback: Memory 9 created: Rust Setup
+2026-07-04 00:54:14,657 [INFO] nucleo.memory.writeback: Memory 10 created: Python Language
+2026-07-04 00:54:14,695 [INFO] nucleo.memory.writeback: Memory 11 created: Python Language
+2026-07-04 00:54:14,729 [INFO] nucleo.memory.writeback: Memory 12 created: Project Alpha Config
+2026-07-04 00:54:14,737 [INFO] nucleo.memory.writeback: Memory 13 created: Project Beta Config
+2026-07-04 00:54:14,772 [INFO] nucleo.memory.writeback: Memory 14 created: Rule 0
+2026-07-04 00:54:14,780 [INFO] nucleo.memory.writeback: Memory 15 created: Rule 1
+2026-07-04 00:54:14,788 [INFO] nucleo.memory.writeback: Memory 16 created: Rule 2
+2026-07-04 00:54:14,795 [INFO] nucleo.memory.writeback: Memory 17 created: Rule 3
+2026-07-04 00:54:14,803 [INFO] nucleo.memory.writeback: Memory 18 created: Rule 4
+2026-07-04 00:54:14,837 [INFO] nucleo.memory.writeback: Memory 19 created: Rule 0
+2026-07-04 00:54:14,845 [INFO] nucleo.memory.writeback: Memory 20 created: Rule 1
+2026-07-04 00:54:14,853 [INFO] nucleo.memory.writeback: Memory 21 created: Rule 2
+2026-07-04 00:54:14,862 [INFO] nucleo.memory.writeback: Memory 22 created: Rule 3
+2026-07-04 00:54:14,872 [INFO] nucleo.memory.writeback: Memory 23 created: Rule 4
+2026-07-04 00:54:14,900 [INFO] nucleo.memory.writeback: Memory 24 created: Rule 0
+2026-07-04 00:54:14,920 [INFO] nucleo.memory.writeback: Memory 25 created: Rule 1
+2026-07-04 00:54:14,932 [INFO] nucleo.memory.writeback: Memory 26 created: Rule 2
+2026-07-04 00:54:14,944 [INFO] nucleo.memory.writeback: Memory 27 created: Rule 3
+2026-07-04 00:54:14,956 [INFO] nucleo.memory.writeback: Memory 28 created: Rule 4
+2026-07-04 00:54:15,096 [INFO] nucleo.memory.writeback: Memory 29 created: Test Rule
+2026-07-04 00:54:15,171 [INFO] nucleo.memory.writeback: Memory 30 created: Duplicate
+2026-07-04 00:55:04,988 [INFO] nucleo.memory.writeback: Memory 1 created: Title
+2026-07-04 00:55:05,022 [INFO] nucleo.memory.writeback: Memory 2 created: Python Best Practices
+2026-07-04 00:55:05,063 [INFO] nucleo.memory.writeback: Memory 3 created: Evidence Test
+2026-07-04 00:55:05,100 [INFO] nucleo.memory.writeback: Memory 4 created: Sourced Memory
+2026-07-04 00:55:05,147 [INFO] nucleo.memory.writeback: Memory 5 created: Citation Test
+2026-07-04 00:55:05,180 [INFO] nucleo.memory.writeback: Memory 6 created: Python Setup
+2026-07-04 00:55:05,188 [INFO] nucleo.memory.writeback: Memory 7 created: Rust Setup
+2026-07-04 00:55:05,220 [INFO] nucleo.memory.writeback: Memory 8 created: Python Setup
+2026-07-04 00:55:05,227 [INFO] nucleo.memory.writeback: Memory 9 created: Rust Setup
+2026-07-04 00:55:05,294 [INFO] nucleo.memory.writeback: Memory 10 created: Python Language
+2026-07-04 00:55:05,337 [INFO] nucleo.memory.writeback: Memory 11 created: Python Language
+2026-07-04 00:55:05,370 [INFO] nucleo.memory.writeback: Memory 12 created: Project Alpha Config
+2026-07-04 00:55:05,378 [INFO] nucleo.memory.writeback: Memory 13 created: Project Beta Config
+2026-07-04 00:55:05,407 [INFO] nucleo.memory.writeback: Memory 14 created: Rule 0
+2026-07-04 00:55:05,418 [INFO] nucleo.memory.writeback: Memory 15 created: Rule 1
+2026-07-04 00:55:05,426 [INFO] nucleo.memory.writeback: Memory 16 created: Rule 2
+2026-07-04 00:55:05,434 [INFO] nucleo.memory.writeback: Memory 17 created: Rule 3
+2026-07-04 00:55:05,446 [INFO] nucleo.memory.writeback: Memory 18 created: Rule 4
+2026-07-04 00:55:05,478 [INFO] nucleo.memory.writeback: Memory 19 created: Rule 0
+2026-07-04 00:55:05,486 [INFO] nucleo.memory.writeback: Memory 20 created: Rule 1
+2026-07-04 00:55:05,493 [INFO] nucleo.memory.writeback: Memory 21 created: Rule 2
+2026-07-04 00:55:05,501 [INFO] nucleo.memory.writeback: Memory 22 created: Rule 3
+2026-07-04 00:55:05,509 [INFO] nucleo.memory.writeback: Memory 23 created: Rule 4
+2026-07-04 00:55:05,537 [INFO] nucleo.memory.writeback: Memory 24 created: Rule 0
+2026-07-04 00:55:05,545 [INFO] nucleo.memory.writeback: Memory 25 created: Rule 1
+2026-07-04 00:55:05,554 [INFO] nucleo.memory.writeback: Memory 26 created: Rule 2
+2026-07-04 00:55:05,562 [INFO] nucleo.memory.writeback: Memory 27 created: Rule 3
+2026-07-04 00:55:05,577 [INFO] nucleo.memory.writeback: Memory 28 created: Rule 4
+2026-07-04 00:55:05,667 [INFO] nucleo.memory.writeback: Memory 29 created: Test Rule
+2026-07-04 00:55:05,714 [INFO] nucleo.memory.writeback: Memory 30 created: Duplicate
+2026-07-04 00:56:14,490 [INFO] nucleo.memory.writeback: Memory 1 created: Title
+2026-07-04 00:56:14,526 [INFO] nucleo.memory.writeback: Memory 2 created: Python Best Practices
+2026-07-04 00:56:14,566 [INFO] nucleo.memory.writeback: Memory 3 created: Evidence Test
+2026-07-04 00:56:14,611 [INFO] nucleo.memory.writeback: Memory 4 created: Sourced Memory
+2026-07-04 00:56:14,647 [INFO] nucleo.memory.writeback: Memory 5 created: Citation Test
+2026-07-04 00:56:14,682 [INFO] nucleo.memory.writeback: Memory 6 created: Python Setup
+2026-07-04 00:56:14,690 [INFO] nucleo.memory.writeback: Memory 7 created: Rust Setup
+2026-07-04 00:56:14,715 [INFO] nucleo.memory.writeback: Memory 8 created: Python Setup
+2026-07-04 00:56:14,723 [INFO] nucleo.memory.writeback: Memory 9 created: Rust Setup
+2026-07-04 00:56:14,753 [INFO] nucleo.memory.writeback: Memory 10 created: Noise Setup 0
+2026-07-04 00:56:14,763 [INFO] nucleo.memory.writeback: Memory 11 created: Noise Setup 1
+2026-07-04 00:56:14,771 [INFO] nucleo.memory.writeback: Memory 12 created: Noise Setup 2
+2026-07-04 00:56:14,777 [INFO] nucleo.memory.writeback: Memory 13 created: Noise Setup 3
+2026-07-04 00:56:14,785 [INFO] nucleo.memory.writeback: Memory 14 created: Noise Setup 4
+2026-07-04 00:56:14,792 [INFO] nucleo.memory.writeback: Memory 15 created: Target Setup
+2026-07-04 00:56:14,858 [INFO] nucleo.memory.writeback: Memory 16 created: Python Language
+2026-07-04 00:56:14,889 [INFO] nucleo.memory.writeback: Memory 17 created: Python Language
+2026-07-04 00:56:14,923 [INFO] nucleo.memory.writeback: Memory 18 created: Project Alpha Config
+2026-07-04 00:56:14,932 [INFO] nucleo.memory.writeback: Memory 19 created: Project Beta Config
+2026-07-04 00:56:14,963 [INFO] nucleo.memory.writeback: Memory 20 created: Rule 0
+2026-07-04 00:56:14,972 [INFO] nucleo.memory.writeback: Memory 21 created: Rule 1
+2026-07-04 00:56:14,980 [INFO] nucleo.memory.writeback: Memory 22 created: Rule 2
+2026-07-04 00:56:14,988 [INFO] nucleo.memory.writeback: Memory 23 created: Rule 3
+2026-07-04 00:56:14,995 [INFO] nucleo.memory.writeback: Memory 24 created: Rule 4
+2026-07-04 00:56:15,040 [INFO] nucleo.memory.writeback: Memory 25 created: Rule 0
+2026-07-04 00:56:15,048 [INFO] nucleo.memory.writeback: Memory 26 created: Rule 1
+2026-07-04 00:56:15,055 [INFO] nucleo.memory.writeback: Memory 27 created: Rule 2
+2026-07-04 00:56:15,063 [INFO] nucleo.memory.writeback: Memory 28 created: Rule 3
+2026-07-04 00:56:15,069 [INFO] nucleo.memory.writeback: Memory 29 created: Rule 4
+2026-07-04 00:56:15,095 [INFO] nucleo.memory.writeback: Memory 30 created: Rule 0
+2026-07-04 00:56:15,102 [INFO] nucleo.memory.writeback: Memory 31 created: Rule 1
+2026-07-04 00:56:15,110 [INFO] nucleo.memory.writeback: Memory 32 created: Rule 2
+2026-07-04 00:56:15,117 [INFO] nucleo.memory.writeback: Memory 33 created: Rule 3
+2026-07-04 00:56:15,125 [INFO] nucleo.memory.writeback: Memory 34 created: Rule 4
+2026-07-04 00:56:15,211 [INFO] nucleo.memory.writeback: Memory 35 created: Test Rule
+2026-07-04 00:56:15,254 [INFO] nucleo.memory.writeback: Memory 36 created: Duplicate
+2026-07-04 00:56:40,711 [INFO] nucleo.memory.writeback: Memory 1 created: Title
+2026-07-04 00:56:40,750 [INFO] nucleo.memory.writeback: Memory 2 created: Python Best Practices
+2026-07-04 00:56:40,776 [INFO] nucleo.memory.writeback: Memory 3 created: Evidence Test
+2026-07-04 00:56:40,807 [INFO] nucleo.memory.writeback: Memory 4 created: Sourced Memory
+2026-07-04 00:56:40,845 [INFO] nucleo.memory.writeback: Memory 5 created: Citation Test
+2026-07-04 00:56:40,875 [INFO] nucleo.memory.writeback: Memory 6 created: Python Setup
+2026-07-04 00:56:40,882 [INFO] nucleo.memory.writeback: Memory 7 created: Rust Setup
+2026-07-04 00:56:40,908 [INFO] nucleo.memory.writeback: Memory 8 created: Python Setup
+2026-07-04 00:56:40,918 [INFO] nucleo.memory.writeback: Memory 9 created: Rust Setup
+2026-07-04 00:56:40,944 [INFO] nucleo.memory.writeback: Memory 10 created: Noise Setup 0
+2026-07-04 00:56:40,952 [INFO] nucleo.memory.writeback: Memory 11 created: Noise Setup 1
+2026-07-04 00:56:40,960 [INFO] nucleo.memory.writeback: Memory 12 created: Noise Setup 2
+2026-07-04 00:56:40,968 [INFO] nucleo.memory.writeback: Memory 13 created: Noise Setup 3
+2026-07-04 00:56:40,977 [INFO] nucleo.memory.writeback: Memory 14 created: Noise Setup 4
+2026-07-04 00:56:40,989 [INFO] nucleo.memory.writeback: Memory 15 created: Target Setup
+2026-07-04 00:56:41,104 [INFO] nucleo.memory.writeback: Memory 16 created: Python Language
+2026-07-04 00:56:41,135 [INFO] nucleo.memory.writeback: Memory 17 created: Python Language
+2026-07-04 00:56:41,167 [INFO] nucleo.memory.writeback: Memory 18 created: Project Alpha Config
+2026-07-04 00:56:41,174 [INFO] nucleo.memory.writeback: Memory 19 created: Project Beta Config
+2026-07-04 00:56:41,204 [INFO] nucleo.memory.writeback: Memory 20 created: Rule 0
+2026-07-04 00:56:41,211 [INFO] nucleo.memory.writeback: Memory 21 created: Rule 1
+2026-07-04 00:56:41,219 [INFO] nucleo.memory.writeback: Memory 22 created: Rule 2
+2026-07-04 00:56:41,227 [INFO] nucleo.memory.writeback: Memory 23 created: Rule 3
+2026-07-04 00:56:41,235 [INFO] nucleo.memory.writeback: Memory 24 created: Rule 4
+2026-07-04 00:56:41,266 [INFO] nucleo.memory.writeback: Memory 25 created: Rule 0
+2026-07-04 00:56:41,274 [INFO] nucleo.memory.writeback: Memory 26 created: Rule 1
+2026-07-04 00:56:41,282 [INFO] nucleo.memory.writeback: Memory 27 created: Rule 2
+2026-07-04 00:56:41,290 [INFO] nucleo.memory.writeback: Memory 28 created: Rule 3
+2026-07-04 00:56:41,297 [INFO] nucleo.memory.writeback: Memory 29 created: Rule 4
+2026-07-04 00:56:41,325 [INFO] nucleo.memory.writeback: Memory 30 created: Rule 0
+2026-07-04 00:56:41,334 [INFO] nucleo.memory.writeback: Memory 31 created: Rule 1
+2026-07-04 00:56:41,344 [INFO] nucleo.memory.writeback: Memory 32 created: Rule 2
+2026-07-04 00:56:41,351 [INFO] nucleo.memory.writeback: Memory 33 created: Rule 3
+2026-07-04 00:56:41,359 [INFO] nucleo.memory.writeback: Memory 34 created: Rule 4
+2026-07-04 00:56:41,449 [INFO] nucleo.memory.writeback: Memory 35 created: Test Rule
+2026-07-04 00:56:41,493 [INFO] nucleo.memory.writeback: Memory 36 created: Duplicate
+2026-07-04 00:56:58,541 [INFO] nucleo.memory.writeback: Memory 1 created: Python Setup
+2026-07-04 00:56:58,547 [INFO] nucleo.memory.writeback: Memory 2 created: Rust Setup
+2026-07-04 00:56:58,573 [INFO] nucleo.memory.writeback: Memory 3 created: Python Setup
+2026-07-04 00:56:58,582 [INFO] nucleo.memory.writeback: Memory 4 created: Rust Setup
+2026-07-04 00:56:58,620 [INFO] nucleo.memory.writeback: Memory 5 created: Noise Setup 0
+2026-07-04 00:56:58,631 [INFO] nucleo.memory.writeback: Memory 6 created: Noise Setup 1
+2026-07-04 00:56:58,641 [INFO] nucleo.memory.writeback: Memory 7 created: Noise Setup 2
+2026-07-04 00:56:58,651 [INFO] nucleo.memory.writeback: Memory 8 created: Noise Setup 3
+2026-07-04 00:56:58,661 [INFO] nucleo.memory.writeback: Memory 9 created: Noise Setup 4
+2026-07-04 00:56:58,671 [INFO] nucleo.memory.writeback: Memory 10 created: Target Setup
+2026-07-04 00:57:08,487 [INFO] nucleo.memory.writeback: Memory 1 created: Title
+2026-07-04 00:57:08,607 [INFO] nucleo.memory.writeback: Memory 2 created: Python Best Practices
+2026-07-04 00:57:08,688 [INFO] nucleo.memory.writeback: Memory 3 created: Evidence Test
+2026-07-04 00:57:08,749 [INFO] nucleo.memory.writeback: Memory 4 created: Sourced Memory
+2026-07-04 00:57:08,780 [INFO] nucleo.memory.writeback: Memory 5 created: Citation Test
+2026-07-04 00:57:08,814 [INFO] nucleo.memory.writeback: Memory 6 created: Python Setup
+2026-07-04 00:57:08,823 [INFO] nucleo.memory.writeback: Memory 7 created: Rust Setup
+2026-07-04 00:57:08,854 [INFO] nucleo.memory.writeback: Memory 8 created: Python Setup
+2026-07-04 00:57:08,862 [INFO] nucleo.memory.writeback: Memory 9 created: Rust Setup
+2026-07-04 00:57:08,895 [INFO] nucleo.memory.writeback: Memory 10 created: Noise Setup 0
+2026-07-04 00:57:08,903 [INFO] nucleo.memory.writeback: Memory 11 created: Noise Setup 1
+2026-07-04 00:57:08,913 [INFO] nucleo.memory.writeback: Memory 12 created: Noise Setup 2
+2026-07-04 00:57:08,923 [INFO] nucleo.memory.writeback: Memory 13 created: Noise Setup 3
+2026-07-04 00:57:08,932 [INFO] nucleo.memory.writeback: Memory 14 created: Noise Setup 4
+2026-07-04 00:57:08,945 [INFO] nucleo.memory.writeback: Memory 15 created: Target Setup
+2026-07-04 00:57:09,031 [INFO] nucleo.memory.writeback: Memory 16 created: Python Language
+2026-07-04 00:57:09,066 [INFO] nucleo.memory.writeback: Memory 17 created: Python Language
+2026-07-04 00:57:09,099 [INFO] nucleo.memory.writeback: Memory 18 created: Project Alpha Config
+2026-07-04 00:57:09,110 [INFO] nucleo.memory.writeback: Memory 19 created: Project Beta Config
+2026-07-04 00:57:09,148 [INFO] nucleo.memory.writeback: Memory 20 created: Rule 0
+2026-07-04 00:57:09,158 [INFO] nucleo.memory.writeback: Memory 21 created: Rule 1
+2026-07-04 00:57:09,167 [INFO] nucleo.memory.writeback: Memory 22 created: Rule 2
+2026-07-04 00:57:09,176 [INFO] nucleo.memory.writeback: Memory 23 created: Rule 3
+2026-07-04 00:57:09,185 [INFO] nucleo.memory.writeback: Memory 24 created: Rule 4
+2026-07-04 00:57:09,220 [INFO] nucleo.memory.writeback: Memory 25 created: Rule 0
+2026-07-04 00:57:09,230 [INFO] nucleo.memory.writeback: Memory 26 created: Rule 1
+2026-07-04 00:57:09,242 [INFO] nucleo.memory.writeback: Memory 27 created: Rule 2
+2026-07-04 00:57:09,250 [INFO] nucleo.memory.writeback: Memory 28 created: Rule 3
+2026-07-04 00:57:09,265 [INFO] nucleo.memory.writeback: Memory 29 created: Rule 4
+2026-07-04 00:57:09,311 [INFO] nucleo.memory.writeback: Memory 30 created: Rule 0
+2026-07-04 00:57:09,320 [INFO] nucleo.memory.writeback: Memory 31 created: Rule 1
+2026-07-04 00:57:09,327 [INFO] nucleo.memory.writeback: Memory 32 created: Rule 2
+2026-07-04 00:57:09,335 [INFO] nucleo.memory.writeback: Memory 33 created: Rule 3
+2026-07-04 00:57:09,343 [INFO] nucleo.memory.writeback: Memory 34 created: Rule 4
+2026-07-04 00:57:09,468 [INFO] nucleo.memory.writeback: Memory 35 created: Test Rule
+2026-07-04 00:57:09,516 [INFO] nucleo.memory.writeback: Memory 36 created: Duplicate
+2026-07-04 00:57:13,564 [INFO] nucleo.memory.writeback: Memory 3 created: Test
+2026-07-04 02:16:55,078 [INFO] nucleo.memory.writeback: Memory 1 created: Title
+2026-07-04 02:16:55,103 [INFO] nucleo.memory.writeback: Memory 2 created: Python Best Practices
+2026-07-04 02:16:55,134 [INFO] nucleo.memory.writeback: Memory 3 created: Evidence Test
+2026-07-04 02:16:55,164 [INFO] nucleo.memory.writeback: Memory 4 created: Sourced Memory
+2026-07-04 02:16:55,212 [INFO] nucleo.memory.writeback: Memory 5 created: Citation Test
+2026-07-04 02:16:55,250 [INFO] nucleo.memory.writeback: Memory 6 created: Python Setup
+2026-07-04 02:16:55,259 [INFO] nucleo.memory.writeback: Memory 7 created: Rust Setup
+2026-07-04 02:16:55,293 [INFO] nucleo.memory.writeback: Memory 8 created: Python Setup
+2026-07-04 02:16:55,301 [INFO] nucleo.memory.writeback: Memory 9 created: Rust Setup
+2026-07-04 02:16:55,334 [INFO] nucleo.memory.writeback: Memory 10 created: Noise Setup 0
+2026-07-04 02:16:55,342 [INFO] nucleo.memory.writeback: Memory 11 created: Noise Setup 1
+2026-07-04 02:16:55,354 [INFO] nucleo.memory.writeback: Memory 12 created: Noise Setup 2
+2026-07-04 02:16:55,364 [INFO] nucleo.memory.writeback: Memory 13 created: Noise Setup 3
+2026-07-04 02:16:55,373 [INFO] nucleo.memory.writeback: Memory 14 created: Noise Setup 4
+2026-07-04 02:16:55,382 [INFO] nucleo.memory.writeback: Memory 15 created: Target Setup
+2026-07-04 02:16:55,456 [INFO] nucleo.memory.writeback: Memory 16 created: Python Language
+2026-07-04 02:16:55,496 [INFO] nucleo.memory.writeback: Memory 17 created: Python Language
+2026-07-04 02:16:55,530 [INFO] nucleo.memory.writeback: Memory 18 created: Project Alpha Config
+2026-07-04 02:16:55,541 [INFO] nucleo.memory.writeback: Memory 19 created: Project Beta Config
+2026-07-04 02:16:55,577 [INFO] nucleo.memory.writeback: Memory 20 created: Rule 0
+2026-07-04 02:16:55,587 [INFO] nucleo.memory.writeback: Memory 21 created: Rule 1
+2026-07-04 02:16:55,596 [INFO] nucleo.memory.writeback: Memory 22 created: Rule 2
+2026-07-04 02:16:55,605 [INFO] nucleo.memory.writeback: Memory 23 created: Rule 3
+2026-07-04 02:16:55,613 [INFO] nucleo.memory.writeback: Memory 24 created: Rule 4
+2026-07-04 02:16:55,646 [INFO] nucleo.memory.writeback: Memory 25 created: Rule 0
+2026-07-04 02:16:55,654 [INFO] nucleo.memory.writeback: Memory 26 created: Rule 1
+2026-07-04 02:16:55,660 [INFO] nucleo.memory.writeback: Memory 27 created: Rule 2
+2026-07-04 02:16:55,666 [INFO] nucleo.memory.writeback: Memory 28 created: Rule 3
+2026-07-04 02:16:55,674 [INFO] nucleo.memory.writeback: Memory 29 created: Rule 4
+2026-07-04 02:16:55,699 [INFO] nucleo.memory.writeback: Memory 30 created: Rule 0
+2026-07-04 02:16:55,706 [INFO] nucleo.memory.writeback: Memory 31 created: Rule 1
+2026-07-04 02:16:55,713 [INFO] nucleo.memory.writeback: Memory 32 created: Rule 2
+2026-07-04 02:16:55,722 [INFO] nucleo.memory.writeback: Memory 33 created: Rule 3
+2026-07-04 02:16:55,728 [INFO] nucleo.memory.writeback: Memory 34 created: Rule 4
+2026-07-04 02:16:55,807 [INFO] nucleo.memory.writeback: Memory 35 created: Test Rule
+2026-07-04 02:16:55,849 [INFO] nucleo.memory.writeback: Memory 36 created: Duplicate
+2026-07-04 02:17:28,717 [INFO] nucleo.memory.writeback: Memory 4 created: NUCLEO é o cérebro central
+2026-07-04 02:17:28,726 [INFO] nucleo.memory.writeback: Memory 5 created: Segredos nunca são armazenados
+2026-07-04 02:17:28,736 [INFO] nucleo.memory.writeback: Memory 6 created: Respostas sem evidência declaram incerteza
+2026-07-04 02:17:28,745 [INFO] nucleo.memory.writeback: Memory 7 created: Nucleo ECC - Everything Claude Code
+2026-07-04 02:17:28,757 [INFO] nucleo.memory.writeback: Memory 8 created: Ponytail mode - lazy engineering
+2026-07-04 02:17:28,767 [INFO] nucleo.memory.writeback: Memory 9 created: Prefira subagent_type='general' para tasks complexas
+2026-07-04 02:17:28,778 [INFO] nucleo.memory.writeback: Memory 10 created: Memory validation pipeline
+2026-07-04 02:17:28,788 [INFO] nucleo.memory.writeback: Memory 11 created: Cross-test pollution por env vars globais
+2026-07-04 02:17:28,801 [INFO] nucleo.memory.writeback: Memory 12 created: FOREIGN KEY constraint em cleanup de testes
+2026-07-04 02:17:28,811 [INFO] nucleo.memory.writeback: Memory 13 created: Correção: search FTS sanitization com stopwords
+2026-07-04 02:17:28,821 [INFO] nucleo.memory.writeback: Memory 14 created: Knowledge Agent system prompt v1
+2026-07-04 02:17:28,827 [INFO] nucleo.memory.writeback: Memory 15 created: Como usar nucleo search
+2026-07-04 02:17:28,834 [INFO] nucleo.memory.writeback: Memory 16 created: Como usar nucleo ask
+2026-07-04 02:17:28,842 [INFO] nucleo.memory.writeback: Memory 17 created: SQLite FTS5 Documentation
+2026-07-04 02:17:28,848 [INFO] nucleo.memory.writeback: Memory 18 created: Decisão: stdlib-only no MVP
+2026-07-04 02:17:28,856 [INFO] nucleo.memory.writeback: Memory 19 created: Decisão: vetor hash determinístico
+2026-07-04 02:17:28,864 [INFO] nucleo.memory.writeback: Memory 20 created: Evidência: SQLite FTS5 funciona sem internet
+2026-07-04 02:17:28,872 [INFO] nucleo.memory.writeback: Memory 21 created: Idioma preferido
+2026-07-04 02:17:28,878 [INFO] nucleo.memory.writeback: Memory 22 created: Padrões de segredo monitorados
+2026-07-04 02:17:28,891 [INFO] nucleo.memory.writeback: Memory 23 created: Fluxo de commit recomendado
+2026-07-04 02:17:28,901 [INFO] nucleo.memory.writeback: Memory 24 created: Template de memory_type para novo conhecimento
+2026-07-04 02:17:58,112 [INFO] nucleo.memory.writeback: Memory 1 created: Title
+2026-07-04 02:17:58,139 [INFO] nucleo.memory.writeback: Memory 2 created: Python Best Practices
+2026-07-04 02:17:58,175 [INFO] nucleo.memory.writeback: Memory 3 created: Evidence Test
+2026-07-04 02:17:58,210 [INFO] nucleo.memory.writeback: Memory 4 created: Sourced Memory
+2026-07-04 02:17:58,247 [INFO] nucleo.memory.writeback: Memory 5 created: Citation Test
+2026-07-04 02:17:58,282 [INFO] nucleo.memory.writeback: Memory 6 created: Export Test
+2026-07-04 02:17:58,342 [INFO] nucleo.memory.writeback: Memory 7 created: Python Setup
+2026-07-04 02:17:58,350 [INFO] nucleo.memory.writeback: Memory 8 created: Rust Setup
+2026-07-04 02:17:58,381 [INFO] nucleo.memory.writeback: Memory 9 created: Python Setup
+2026-07-04 02:17:58,388 [INFO] nucleo.memory.writeback: Memory 10 created: Rust Setup
+2026-07-04 02:17:58,412 [INFO] nucleo.memory.writeback: Memory 11 created: Noise Setup 0
+2026-07-04 02:17:58,420 [INFO] nucleo.memory.writeback: Memory 12 created: Noise Setup 1
+2026-07-04 02:17:58,427 [INFO] nucleo.memory.writeback: Memory 13 created: Noise Setup 2
+2026-07-04 02:17:58,433 [INFO] nucleo.memory.writeback: Memory 14 created: Noise Setup 3
+2026-07-04 02:17:58,439 [INFO] nucleo.memory.writeback: Memory 15 created: Noise Setup 4
+2026-07-04 02:17:58,445 [INFO] nucleo.memory.writeback: Memory 16 created: Target Setup
+2026-07-04 02:17:58,504 [INFO] nucleo.memory.writeback: Memory 17 created: Python Language
+2026-07-04 02:17:58,530 [INFO] nucleo.memory.writeback: Memory 18 created: Python Language
+2026-07-04 02:17:58,558 [INFO] nucleo.memory.writeback: Memory 19 created: Project Alpha Config
+2026-07-04 02:17:58,564 [INFO] nucleo.memory.writeback: Memory 20 created: Project Beta Config
+2026-07-04 02:17:58,590 [INFO] nucleo.memory.writeback: Memory 21 created: Rule 0
+2026-07-04 02:17:58,597 [INFO] nucleo.memory.writeback: Memory 22 created: Rule 1
+2026-07-04 02:17:58,603 [INFO] nucleo.memory.writeback: Memory 23 created: Rule 2
+2026-07-04 02:17:58,609 [INFO] nucleo.memory.writeback: Memory 24 created: Rule 3
+2026-07-04 02:17:58,615 [INFO] nucleo.memory.writeback: Memory 25 created: Rule 4
+2026-07-04 02:17:58,641 [INFO] nucleo.memory.writeback: Memory 26 created: Rule 0
+2026-07-04 02:17:58,648 [INFO] nucleo.memory.writeback: Memory 27 created: Rule 1
+2026-07-04 02:17:58,657 [INFO] nucleo.memory.writeback: Memory 28 created: Rule 2
+2026-07-04 02:17:58,664 [INFO] nucleo.memory.writeback: Memory 29 created: Rule 3
+2026-07-04 02:17:58,671 [INFO] nucleo.memory.writeback: Memory 30 created: Rule 4
+2026-07-04 02:17:58,698 [INFO] nucleo.memory.writeback: Memory 31 created: Rule 0
+2026-07-04 02:17:58,707 [INFO] nucleo.memory.writeback: Memory 32 created: Rule 1
+2026-07-04 02:17:58,716 [INFO] nucleo.memory.writeback: Memory 33 created: Rule 2
+2026-07-04 02:17:58,724 [INFO] nucleo.memory.writeback: Memory 34 created: Rule 3
+2026-07-04 02:17:58,730 [INFO] nucleo.memory.writeback: Memory 35 created: Rule 4
+2026-07-04 02:17:58,814 [INFO] nucleo.memory.writeback: Memory 36 created: Test Rule
+2026-07-04 02:17:58,859 [INFO] nucleo.memory.writeback: Memory 37 created: Duplicate
+2026-07-04 02:18:29,123 [INFO] nucleo.memory.writeback: Memory 1 created: Title
+2026-07-04 02:18:29,159 [INFO] nucleo.memory.writeback: Memory 2 created: Python Best Practices
+2026-07-04 02:18:29,184 [INFO] nucleo.memory.writeback: Memory 3 created: Evidence Test
+2026-07-04 02:18:29,212 [INFO] nucleo.memory.writeback: Memory 4 created: Sourced Memory
+2026-07-04 02:18:29,239 [INFO] nucleo.memory.writeback: Memory 5 created: Citation Test
+2026-07-04 02:18:29,266 [INFO] nucleo.memory.writeback: Memory 6 created: Export Test
+2026-07-04 02:18:29,291 [INFO] nucleo.memory.writeback: Memory 7 created: Export Test
+2026-07-04 02:18:29,321 [INFO] nucleo.memory.writeback: Memory 8 created: Python Setup
+2026-07-04 02:18:29,328 [INFO] nucleo.memory.writeback: Memory 9 created: Rust Setup
+2026-07-04 02:18:29,352 [INFO] nucleo.memory.writeback: Memory 10 created: Python Setup
+2026-07-04 02:18:29,360 [INFO] nucleo.memory.writeback: Memory 11 created: Rust Setup
+2026-07-04 02:18:29,383 [INFO] nucleo.memory.writeback: Memory 12 created: Noise Setup 0
+2026-07-04 02:18:29,390 [INFO] nucleo.memory.writeback: Memory 13 created: Noise Setup 1
+2026-07-04 02:18:29,398 [INFO] nucleo.memory.writeback: Memory 14 created: Noise Setup 2
+2026-07-04 02:18:29,405 [INFO] nucleo.memory.writeback: Memory 15 created: Noise Setup 3
+2026-07-04 02:18:29,411 [INFO] nucleo.memory.writeback: Memory 16 created: Noise Setup 4
+2026-07-04 02:18:29,418 [INFO] nucleo.memory.writeback: Memory 17 created: Target Setup
+2026-07-04 02:18:29,473 [INFO] nucleo.memory.writeback: Memory 18 created: Python Language
+2026-07-04 02:18:29,503 [INFO] nucleo.memory.writeback: Memory 19 created: Python Language
+2026-07-04 02:18:29,532 [INFO] nucleo.memory.writeback: Memory 20 created: Project Alpha Config
+2026-07-04 02:18:29,538 [INFO] nucleo.memory.writeback: Memory 21 created: Project Beta Config
+2026-07-04 02:18:29,573 [INFO] nucleo.memory.writeback: Memory 22 created: Rule 0
+2026-07-04 02:18:29,582 [INFO] nucleo.memory.writeback: Memory 23 created: Rule 1
+2026-07-04 02:18:29,589 [INFO] nucleo.memory.writeback: Memory 24 created: Rule 2
+2026-07-04 02:18:29,601 [INFO] nucleo.memory.writeback: Memory 25 created: Rule 3
+2026-07-04 02:18:29,608 [INFO] nucleo.memory.writeback: Memory 26 created: Rule 4
+2026-07-04 02:18:29,631 [INFO] nucleo.memory.writeback: Memory 27 created: Rule 0
+2026-07-04 02:18:29,637 [INFO] nucleo.memory.writeback: Memory 28 created: Rule 1
+2026-07-04 02:18:29,644 [INFO] nucleo.memory.writeback: Memory 29 created: Rule 2
+2026-07-04 02:18:29,650 [INFO] nucleo.memory.writeback: Memory 30 created: Rule 3
+2026-07-04 02:18:29,657 [INFO] nucleo.memory.writeback: Memory 31 created: Rule 4
+2026-07-04 02:18:29,683 [INFO] nucleo.memory.writeback: Memory 32 created: Rule 0
+2026-07-04 02:18:29,690 [INFO] nucleo.memory.writeback: Memory 33 created: Rule 1
+2026-07-04 02:18:29,696 [INFO] nucleo.memory.writeback: Memory 34 created: Rule 2
+2026-07-04 02:18:29,703 [INFO] nucleo.memory.writeback: Memory 35 created: Rule 3
+2026-07-04 02:18:29,709 [INFO] nucleo.memory.writeback: Memory 36 created: Rule 4
+2026-07-04 02:18:29,784 [INFO] nucleo.memory.writeback: Memory 37 created: Test Rule
+2026-07-04 02:18:29,839 [INFO] nucleo.memory.writeback: Memory 38 created: Duplicate
+2026-07-04 02:18:36,410 [INFO] nucleo.memory.writeback: Memory 25 created: Python é interpretado
+2026-07-04 02:19:23,472 [INFO] nucleo.memory.writeback: Memory 1 created: Title
+2026-07-04 02:19:23,497 [INFO] nucleo.memory.writeback: Memory 2 created: Python Best Practices
+2026-07-04 02:19:23,524 [INFO] nucleo.memory.writeback: Memory 3 created: Evidence Test
+2026-07-04 02:19:23,560 [INFO] nucleo.memory.writeback: Memory 4 created: Sourced Memory
+2026-07-04 02:19:23,599 [INFO] nucleo.memory.writeback: Memory 5 created: Citation Test
+2026-07-04 02:19:23,628 [INFO] nucleo.memory.writeback: Memory 6 created: Export Test
+2026-07-04 02:19:23,651 [INFO] nucleo.memory.writeback: Memory 7 created: Export Test
+2026-07-04 02:19:23,677 [INFO] nucleo.memory.writeback: Memory 8 created: Python Setup
+2026-07-04 02:19:23,686 [INFO] nucleo.memory.writeback: Memory 9 created: Rust Setup
+2026-07-04 02:19:23,710 [INFO] nucleo.memory.writeback: Memory 10 created: Python Setup
+2026-07-04 02:19:23,718 [INFO] nucleo.memory.writeback: Memory 11 created: Rust Setup
+2026-07-04 02:19:23,741 [INFO] nucleo.memory.writeback: Memory 12 created: Noise Setup 0
+2026-07-04 02:19:23,750 [INFO] nucleo.memory.writeback: Memory 13 created: Noise Setup 1
+2026-07-04 02:19:23,756 [INFO] nucleo.memory.writeback: Memory 14 created: Noise Setup 2
+2026-07-04 02:19:23,763 [INFO] nucleo.memory.writeback: Memory 15 created: Noise Setup 3
+2026-07-04 02:19:23,769 [INFO] nucleo.memory.writeback: Memory 16 created: Noise Setup 4
+2026-07-04 02:19:23,776 [INFO] nucleo.memory.writeback: Memory 17 created: Target Setup
+2026-07-04 02:19:23,828 [INFO] nucleo.memory.writeback: Memory 18 created: Python Language
+2026-07-04 02:19:23,855 [INFO] nucleo.memory.writeback: Memory 19 created: Python Language
+2026-07-04 02:19:23,881 [INFO] nucleo.memory.writeback: Memory 20 created: Project Alpha Config
+2026-07-04 02:19:23,890 [INFO] nucleo.memory.writeback: Memory 21 created: Project Beta Config
+2026-07-04 02:19:23,917 [INFO] nucleo.memory.writeback: Memory 22 created: Rule 0
+2026-07-04 02:19:23,924 [INFO] nucleo.memory.writeback: Memory 23 created: Rule 1
+2026-07-04 02:19:23,930 [INFO] nucleo.memory.writeback: Memory 24 created: Rule 2
+2026-07-04 02:19:23,937 [INFO] nucleo.memory.writeback: Memory 25 created: Rule 3
+2026-07-04 02:19:23,944 [INFO] nucleo.memory.writeback: Memory 26 created: Rule 4
+2026-07-04 02:19:23,968 [INFO] nucleo.memory.writeback: Memory 27 created: Rule 0
+2026-07-04 02:19:23,974 [INFO] nucleo.memory.writeback: Memory 28 created: Rule 1
+2026-07-04 02:19:23,981 [INFO] nucleo.memory.writeback: Memory 29 created: Rule 2
+2026-07-04 02:19:23,988 [INFO] nucleo.memory.writeback: Memory 30 created: Rule 3
+2026-07-04 02:19:23,996 [INFO] nucleo.memory.writeback: Memory 31 created: Rule 4
+2026-07-04 02:19:24,019 [INFO] nucleo.memory.writeback: Memory 32 created: Rule 0
+2026-07-04 02:19:24,025 [INFO] nucleo.memory.writeback: Memory 33 created: Rule 1
+2026-07-04 02:19:24,032 [INFO] nucleo.memory.writeback: Memory 34 created: Rule 2
+2026-07-04 02:19:24,038 [INFO] nucleo.memory.writeback: Memory 35 created: Rule 3
+2026-07-04 02:19:24,045 [INFO] nucleo.memory.writeback: Memory 36 created: Rule 4
+2026-07-04 02:19:24,119 [INFO] nucleo.memory.writeback: Memory 37 created: Test Rule
+2026-07-04 02:19:24,164 [INFO] nucleo.memory.writeback: Memory 38 created: Duplicate
+2026-07-04 07:41:38,798 [INFO] nucleo.memory.writeback: Memory 26 created: Teste do Sistema
+2026-07-05 00:22:12,351 [INFO] nucleo.memory.writeback: Memory 1 created: Title
+2026-07-05 00:22:12,408 [INFO] nucleo.memory.writeback: Memory 2 created: Python Best Practices
+2026-07-05 00:22:12,445 [INFO] nucleo.memory.writeback: Memory 3 created: Evidence Test
+2026-07-05 00:22:12,491 [INFO] nucleo.memory.writeback: Memory 4 created: Sourced Memory
+2026-07-05 00:22:12,530 [INFO] nucleo.memory.writeback: Memory 5 created: Citation Test
+2026-07-05 00:22:12,574 [INFO] nucleo.memory.writeback: Memory 6 created: Export Test
+2026-07-05 00:22:12,611 [INFO] nucleo.memory.writeback: Memory 7 created: Export Test
+2026-07-05 00:22:12,647 [INFO] nucleo.memory.writeback: Memory 8 created: Python Setup
+2026-07-05 00:22:12,663 [INFO] nucleo.memory.writeback: Memory 9 created: Rust Setup
+2026-07-05 00:22:12,702 [INFO] nucleo.memory.writeback: Memory 10 created: Python Setup
+2026-07-05 00:22:12,713 [INFO] nucleo.memory.writeback: Memory 11 created: Rust Setup
+2026-07-05 00:22:12,773 [INFO] nucleo.memory.writeback: Memory 12 created: Noise Setup 0
+2026-07-05 00:22:12,789 [INFO] nucleo.memory.writeback: Memory 13 created: Noise Setup 1
+2026-07-05 00:22:12,798 [INFO] nucleo.memory.writeback: Memory 14 created: Noise Setup 2
+2026-07-05 00:22:12,809 [INFO] nucleo.memory.writeback: Memory 15 created: Noise Setup 3
+2026-07-05 00:22:12,817 [INFO] nucleo.memory.writeback: Memory 16 created: Noise Setup 4
+2026-07-05 00:22:12,826 [INFO] nucleo.memory.writeback: Memory 17 created: Target Setup
+2026-07-05 00:22:12,895 [INFO] nucleo.memory.writeback: Memory 18 created: Python Language
+2026-07-05 00:22:12,931 [INFO] nucleo.memory.writeback: Memory 19 created: Python Language
+2026-07-05 00:22:12,966 [INFO] nucleo.memory.writeback: Memory 20 created: Project Alpha Config
+2026-07-05 00:22:12,975 [INFO] nucleo.memory.writeback: Memory 21 created: Project Beta Config
+2026-07-05 00:22:13,009 [INFO] nucleo.memory.writeback: Memory 22 created: Rule 0
+2026-07-05 00:22:13,019 [INFO] nucleo.memory.writeback: Memory 23 created: Rule 1
+2026-07-05 00:22:13,031 [INFO] nucleo.memory.writeback: Memory 24 created: Rule 2
+2026-07-05 00:22:13,045 [INFO] nucleo.memory.writeback: Memory 25 created: Rule 3
+2026-07-05 00:22:13,053 [INFO] nucleo.memory.writeback: Memory 26 created: Rule 4
+2026-07-05 00:22:13,084 [INFO] nucleo.memory.writeback: Memory 27 created: Rule 0
+2026-07-05 00:22:13,095 [INFO] nucleo.memory.writeback: Memory 28 created: Rule 1
+2026-07-05 00:22:13,105 [INFO] nucleo.memory.writeback: Memory 29 created: Rule 2
+2026-07-05 00:22:13,118 [INFO] nucleo.memory.writeback: Memory 30 created: Rule 3
+2026-07-05 00:22:13,127 [INFO] nucleo.memory.writeback: Memory 31 created: Rule 4
+2026-07-05 00:22:13,157 [INFO] nucleo.memory.writeback: Memory 32 created: Rule 0
+2026-07-05 00:22:13,168 [INFO] nucleo.memory.writeback: Memory 33 created: Rule 1
+2026-07-05 00:22:13,178 [INFO] nucleo.memory.writeback: Memory 34 created: Rule 2
+2026-07-05 00:22:13,186 [INFO] nucleo.memory.writeback: Memory 35 created: Rule 3
+2026-07-05 00:22:13,193 [INFO] nucleo.memory.writeback: Memory 36 created: Rule 4
+2026-07-05 00:22:13,287 [INFO] nucleo.memory.writeback: Memory 37 created: Test Rule
+2026-07-05 00:22:13,334 [INFO] nucleo.memory.writeback: Memory 38 created: Duplicate

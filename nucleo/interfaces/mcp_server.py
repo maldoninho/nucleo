@@ -8,11 +8,11 @@ def handle_mcp_request(request: dict) -> dict:
     method = request.get("method", "")
     params = request.get("params", {})
 
-    if method == "biblioteca.add":
+    if method == "nucleo.add":
         result = route_ingest(params)
         return {"result": result}
 
-    if method == "biblioteca.search":
+    if method == "nucleo.search":
         result = route_query(
             params.get("query", ""),
             strategy=params.get("strategy", "hybrid"),
@@ -23,7 +23,7 @@ def handle_mcp_request(request: dict) -> dict:
         )
         return {"result": result}
 
-    if method == "biblioteca.ask":
+    if method == "nucleo.ask":
         result = ask(
             params.get("question", ""),
             project_id=params.get("project_id"),
@@ -35,7 +35,7 @@ def handle_mcp_request(request: dict) -> dict:
 
 
 def run_mcp():
-    print("BIBLIOTECA MCP listening on stdin/stdout", file=sys.stderr)
+    print("NUCLEO MCP listening on stdin/stdout", file=sys.stderr)
     for line in sys.stdin:
         line = line.strip()
         if not line:

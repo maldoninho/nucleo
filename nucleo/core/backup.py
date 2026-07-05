@@ -12,13 +12,13 @@ def create_backup() -> Path:
     if not src.exists():
         raise FileNotFoundError(f"Database not found: {src}")
     ts = datetime.now().strftime("%Y%m%d_%H%M%S")
-    dst = Config.storage_backups / f"biblioteca_backup_{ts}.db"
+    dst = Config.storage_backups / f"nucleo_backup_{ts}.db"
     shutil.copy2(str(src), str(dst))
     return dst
 
 
 def list_backups() -> list[Path]:
-    return sorted(Config.storage_backups.glob("biblioteca_backup_*.db"), reverse=True)
+    return sorted(Config.storage_backups.glob("nucleo_backup_*.db"), reverse=True)
 
 
 def restore_backup(backup_path: str | Path) -> Path:

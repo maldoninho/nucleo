@@ -1,10 +1,10 @@
 # PROJECT CONNECTION PROTOCOL
 
-## How a project connects to BIBLIOTECA
+## How a project connects to NUCLEO
 
-1. Set `BIBLIOTECA_DB_PATH` to the shared database path
-2. Call `biblioteca add` or API endpoint to store project knowledge
-3. Call `biblioteca search --project <project_id>` to retrieve project-specific knowledge
+1. Set `NUCLEO_DB_PATH` to the shared database path
+2. Call `nucleo add` or API endpoint to store project knowledge
+3. Call `nucleo search --project <project_id>` to retrieve project-specific knowledge
 4. Project knowledge is isolated by `project_id` field
 
 ## Conventions
@@ -17,5 +17,5 @@
 ## Installation
 
 ```bash
-pip install -e /path/to/biblioteca
+pip install -e /path/to/nucleo
 ```

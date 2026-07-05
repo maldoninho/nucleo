@@ -1,5 +1,5 @@
-from biblioteca.memory.ingestion import ingest_memory
-from biblioteca.core.export_import import export_memories, import_memories
+from nucleo.memory.ingestion import ingest_memory
+from nucleo.core.export_import import export_memories, import_memories
 
 
 def test_export():

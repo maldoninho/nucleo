@@ -2,7 +2,7 @@
 
 ## Automatic Start
 
-BIBLIOTECA can start automatically when Windows starts.
+NUCLEO can start automatically when Windows starts.
 
 ### Method 1: Task Scheduler
 
@@ -11,11 +11,11 @@ Run:
 scripts\install_windows_startup_task.bat
 ```
 
-This creates a scheduled task "BIBLIOTECA" that runs at user logon with a 30-second delay.
+This creates a scheduled task "NUCLEO" that runs at user logon with a 30-second delay.
 
 ### Method 2: Manual
 
-Create a shortcut to `scripts/start_biblioteca.bat` in:
+Create a shortcut to `scripts/start_nucleo.bat` in:
 ```
 %APPDATA%\Microsoft\Windows\Start Menu\Programs\Startup
 ```
@@ -30,8 +30,8 @@ scripts\remove_windows_startup_task.bat
 
 | Script | Purpose |
 |--------|---------|
-| start_biblioteca.bat | Start the service |
-| stop_biblioteca.bat | Stop the service |
-| status_biblioteca.bat | Check status |
+| start_nucleo.bat | Start the service |
+| stop_nucleo.bat | Stop the service |
+| status_nucleo.bat | Check status |
 | install_windows_startup_task.bat | Register startup task |
 | remove_windows_startup_task.bat | Remove startup task |

@@ -12,7 +12,7 @@ logger = setup_logging(__name__)
 def run_service(api: bool = True, mcp: bool = False, inbox: bool = False):
     Config.ensure_dirs()
     get_db()
-    logger.info("BIBLIOTECA service starting")
+    logger.info("NUCLEO service starting")
 
     threads = []
 

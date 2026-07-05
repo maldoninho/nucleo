@@ -1,6 +1,6 @@
-from biblioteca.core.database import get_db, close_db
-from biblioteca.core.backup import create_backup, list_backups
-from biblioteca.core.config import Config
+from nucleo.core.database import get_db, close_db
+from nucleo.core.backup import create_backup, list_backups
+from nucleo.core.config import Config
 
 
 def test_backup():

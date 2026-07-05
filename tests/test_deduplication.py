@@ -1,6 +1,6 @@
-from biblioteca.core.hashing import hash_memory_entry
-from biblioteca.memory.deduplication import is_duplicate_by_hash, find_similar_by_title
-from biblioteca.memory.ingestion import ingest_memory
+from nucleo.core.hashing import hash_memory_entry
+from nucleo.memory.deduplication import is_duplicate_by_hash, find_similar_by_title
+from nucleo.memory.ingestion import ingest_memory
 
 
 def test_hash_duplicate():

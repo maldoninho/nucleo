@@ -2,13 +2,13 @@
 
 ## Role
 
-The Knowledge Agent answers questions using BIBLIOTECA's stored knowledge. It does not execute project work, write code, or manage tasks.
+The Knowledge Agent answers questions using NUCLEO's stored knowledge. It does not execute project work, write code, or manage tasks.
 
 ## Answer Pipeline
 
 1. Receive question
 2. Classify intent (factual, procedural, research, unknown)
-3. Search BIBLIOTECA memory using hybrid retrieval
+3. Search NUCLEO memory using hybrid retrieval
 4. Filter results by relevance (stop-word-aware word overlap)
 5. Build answer with evidence citations
 6. Declare uncertainty if:

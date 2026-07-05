@@ -1,6 +1,6 @@
-biblioteca:
-  home: ./biblioteca
-  db_path: ./storage/sqlite/biblioteca.db
+nucleo:
+  home: ./nucleo
+  db_path: ./storage/sqlite/nucleo.db
   log_level: INFO
   allow_external_research: false
 

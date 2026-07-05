@@ -1,10 +1,10 @@
-from biblioteca.memory.ingestion import ingest_memory
+from nucleo.memory.ingestion import ingest_memory
 
 
 def test_write_valid():
     result = ingest_memory({
         "title": "Test Rule",
-        "content": "This is a test global rule for BIBLIOTECA.",
+        "content": "This is a test global rule for NUCLEO.",
         "memory_type": "global_rule",
         "tags": "test,rule",
     })

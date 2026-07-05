@@ -67,7 +67,7 @@ class BibliAPIHandler(BaseHTTPRequestHandler):
 def run_api():
     addr = ("0.0.0.0", Config.api_port)
     server = HTTPServer(addr, BibliAPIHandler)
-    print(f"BIBLIOTECA API listening on http://{addr[0]}:{addr[1]}")
+    print(f"NUCLEO API listening on http://{addr[0]}:{addr[1]}")
     try:
         server.serve_forever()
     except KeyboardInterrupt:

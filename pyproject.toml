@@ -1,12 +1,12 @@
 [project]
-name = "biblioteca"
+name = "nucleo"
 version = "0.1.0"
 description = "CENTRAL KNOWLEDGE BRAIN — local-first, persistent, evidence-based knowledge system"
 requires-python = ">=3.11"
 license = {text = "MIT"}
 
 [project.scripts]
-biblioteca = "biblioteca.interfaces.cli:main"
+nucleo = "nucleo.interfaces.cli:main"
 
 [build-system]
 requires = ["setuptools>=75"]

@@ -1,7 +1,7 @@
-from biblioteca.memory.ingestion import ingest_memory
-from biblioteca.memory.keyword_search import search_fts
-from biblioteca.memory.vector_search import search_vector
-from biblioteca.memory.memory_router import route_query
+from nucleo.memory.ingestion import ingest_memory
+from nucleo.memory.keyword_search import search_fts
+from nucleo.memory.vector_search import search_vector
+from nucleo.memory.memory_router import route_query
 
 
 def _populate():

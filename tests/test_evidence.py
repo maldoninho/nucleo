@@ -1,7 +1,7 @@
-from biblioteca.memory.ingestion import ingest_memory
-from biblioteca.evidence.evidence_store import add_evidence, get_evidence_for_memory
-from biblioteca.evidence.source_registry import register_source, get_sources_for_memory
-from biblioteca.evidence.citation_builder import build_citation
+from nucleo.memory.ingestion import ingest_memory
+from nucleo.evidence.evidence_store import add_evidence, get_evidence_for_memory
+from nucleo.evidence.source_registry import register_source, get_sources_for_memory
+from nucleo.evidence.citation_builder import build_citation
 
 
 def test_add_evidence():

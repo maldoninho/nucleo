@@ -1,5 +1,5 @@
-from biblioteca.core.security import contains_secret
-from biblioteca.memory.ingestion import ingest_memory
+from nucleo.core.security import contains_secret
+from nucleo.memory.ingestion import ingest_memory
 
 
 def test_contains_secret():

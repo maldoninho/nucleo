@@ -5,20 +5,20 @@
 ### Create backup
 
 ```bash
-biblioteca backup
+nucleo backup
 ```
 
-Backup file saved to `storage/backups/biblioteca_backup_YYYYMMDD_HHMMSS.db`
+Backup file saved to `storage/backups/nucleo_backup_YYYYMMDD_HHMMSS.db`
 
 ### Restore
 
-Manually copy backup file to `storage/sqlite/biblioteca.db`.
+Manually copy backup file to `storage/sqlite/nucleo.db`.
 
 ## Security
 
 ### Secret Detection
 
-BIBLIOTECA scans all memory content for:
+NUCLEO scans all memory content for:
 
 - API keys and tokens (apikey, secret, token patterns)
 - OpenAI-style keys (sk-..., pk-...)
@@ -41,4 +41,4 @@ All write operations are logged to `access_logs` and `writeback_logs` tables.
 
 ## Configuration
 
-See `.env.example` and `biblioteca.yaml` for configuration options.
+See `.env.example` and `nucleo.yaml` for configuration options.

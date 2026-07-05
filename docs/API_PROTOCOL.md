@@ -1,6 +1,6 @@
 # API PROTOCOL
 
-BIBLIOTECA provides an optional HTTP API. Default port: 8090.
+NUCLEO provides an optional HTTP API. Default port: 8090.
 
 ## Endpoints
 
@@ -30,7 +30,7 @@ Returns: `{"answer", "evidence", "sources", "uncertain"}`
 ## Start
 
 ```bash
-python -m biblioteca.interfaces.api
+python -m nucleo.interfaces.api
 ```
 
 Note: CLI works without API running.

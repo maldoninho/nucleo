@@ -1,5 +1,5 @@
-from biblioteca.memory.ingestion import ingest_memory
-from biblioteca.memory.memory_router import route_query
+from nucleo.memory.ingestion import ingest_memory
+from nucleo.memory.memory_router import route_query
 
 
 def _populate():

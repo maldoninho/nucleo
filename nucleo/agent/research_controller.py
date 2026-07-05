@@ -16,7 +16,7 @@ def external_research(question: str) -> dict | None:
 
     try:
         url = DDG_API.format(q=quote(question))
-        req = Request(url, headers={"User-Agent": "BIBLIOTECA/0.1"})
+        req = Request(url, headers={"User-Agent": "NUCLEO/0.1"})
         resp = urlopen(req, timeout=10)
         data = json.loads(resp.read())
 

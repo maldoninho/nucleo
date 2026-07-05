@@ -12,5 +12,5 @@ def express_uncertainty(question: str) -> str:
         "- The knowledge has not been stored yet.\n"
         "- The search terms did not match existing records.\n"
         "- The knowledge exists but is archived or restricted.\n\n"
-        "To add this knowledge, use: biblioteca add"
+        "To add this knowledge, use: nucleo add"
     )

@@ -1,5 +1,5 @@
-from biblioteca.memory.ingestion import ingest_memory
-from biblioteca.agent.knowledge_agent import ask
+from nucleo.memory.ingestion import ingest_memory
+from nucleo.agent.knowledge_agent import ask
 
 
 def _populate():

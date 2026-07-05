@@ -4,14 +4,14 @@ from http.server import HTTPServer
 from threading import Thread
 from urllib.request import urlopen
 
-from biblioteca.core.database import get_db
-from biblioteca.interfaces.api import BibliAPIHandler
+from nucleo.core.database import get_db
+from nucleo.interfaces.api import BibliAPIHandler
 
 
 def test_api_status():
     get_db()
     port = 19990
-    os.environ["BIBLIOTECA_API_PORT"] = str(port)
+    os.environ["NUCLEO_API_PORT"] = str(port)
     server = HTTPServer(("0.0.0.0", port), BibliAPIHandler)
     t = Thread(target=server.serve_forever, daemon=True)
     t.start()

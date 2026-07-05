@@ -1,31 +1,31 @@
 # MCP PROTOCOL
 
-BIBLIOTECA provides an optional MCP interface over stdin/stdout JSON-RPC.
+NUCLEO provides an optional MCP interface over stdin/stdout JSON-RPC.
 
 ## Methods
 
-### biblioteca.add
+### nucleo.add
 
 ```json
-{"method": "biblioteca.add", "params": {"title": "...", "content": "...", "memory_type": "global_rule"}}
+{"method": "nucleo.add", "params": {"title": "...", "content": "...", "memory_type": "global_rule"}}
 ```
 
-### biblioteca.search
+### nucleo.search
 
 ```json
-{"method": "biblioteca.search", "params": {"query": "...", "project_id": "..."}}
+{"method": "nucleo.search", "params": {"query": "...", "project_id": "..."}}
 ```
 
-### biblioteca.ask
+### nucleo.ask
 
 ```json
-{"method": "biblioteca.ask", "params": {"question": "...", "project_id": "..."}}
+{"method": "nucleo.ask", "params": {"question": "...", "project_id": "..."}}
 ```
 
 ## Start
 
 ```bash
-python -m biblioteca.interfaces.mcp_server
+python -m nucleo.interfaces.mcp_server
 ```
 
 Note: CLI and API work without MCP.

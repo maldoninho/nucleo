@@ -1,4 +1,4 @@
-# BIBLIOTECA SPEC
+# NUCLEO SPEC
 
 Version: 0.1.0  
 Type: CENTRAL KNOWLEDGE BRAIN  
@@ -6,7 +6,7 @@ Status: active
 
 ## Mission
 
-BIBLIOTECA is a local-first, persistent, auditable, searchable, evidence-based knowledge system. It does not execute projects. It is the single source of truth for all knowledge used by agents, agencies, and tools.
+NUCLEO is a local-first, persistent, auditable, searchable, evidence-based knowledge system. It does not execute projects. It is the single source of truth for all knowledge used by agents, agencies, and tools.
 
 ## Core Capabilities
 

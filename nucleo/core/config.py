@@ -4,13 +4,13 @@ from pathlib import Path
 BASE = Path(__file__).resolve().parent.parent.parent
 
 class Config:
-    home: Path = Path(os.getenv("BIBLIOTECA_HOME", str(BASE / "biblioteca")))
-    default_db_path: Path = BASE / "storage" / "sqlite" / "biblioteca.db"
-    db_path: Path = Path(os.getenv("BIBLIOTECA_DB_PATH", str(default_db_path)))
-    log_level: str = os.getenv("BIBLIOTECA_LOG_LEVEL", "INFO")
-    allow_external_research: bool = os.getenv("BIBLIOTECA_ALLOW_EXTERNAL_RESEARCH", "false").lower() == "true"
-    api_port: int = int(os.getenv("BIBLIOTECA_API_PORT", "8090"))
-    mcp_port: int = int(os.getenv("BIBLIOTECA_MCP_PORT", "8091"))
+    home: Path = Path(os.getenv("NUCLEO_HOME", str(BASE / "nucleo")))
+    default_db_path: Path = BASE / "storage" / "sqlite" / "nucleo.db"
+    db_path: Path = Path(os.getenv("NUCLEO_DB_PATH", str(default_db_path)))
+    log_level: str = os.getenv("NUCLEO_LOG_LEVEL", "INFO")
+    allow_external_research: bool = os.getenv("NUCLEO_ALLOW_EXTERNAL_RESEARCH", "false").lower() == "true"
+    api_port: int = int(os.getenv("NUCLEO_API_PORT", "8090"))
+    mcp_port: int = int(os.getenv("NUCLEO_MCP_PORT", "8091"))
 
     storage_sqlite: Path = BASE / "storage" / "sqlite"
     storage_vector: Path = BASE / "storage" / "vector"
@@ -30,5 +30,5 @@ class Config:
 
     @classmethod
     def current_db_path(cls) -> Path:
-        cls.db_path = Path(os.getenv("BIBLIOTECA_DB_PATH", str(cls.default_db_path)))
+        cls.db_path = Path(os.getenv("NUCLEO_DB_PATH", str(cls.default_db_path)))
         return cls.db_path
